@@ -1,0 +1,44 @@
+<!-- 本文件由 scripts/gen_sig_docs_index.py 自动生成，请勿手工编辑 -->
+# openJiuwen 开源仓文档汇集
+
+openJiuwen 社区在 gitcode 组织 [openJiuwen](https://gitcode.com/openJiuwen) 下共有 31 个开源仓（GitHub 镜像组织 [openJiuwen-ai](https://github.com/openJiuwen-ai)）。各仓文档以其仓库为唯一事实来源，本页汇集入口：**中文文档**指向 gitcode 文档列表，**英文文档**指向 GitHub 文档列表。
+
+| 仓库 | 简介 | 中文文档（gitcode） | 英文文档（GitHub） |
+|------|------|--------------------|--------------------|
+| [agent-core](https://gitcode.com/openJiuwen/agent-core) | openJiuwen agent-core可提供AI Agent开发、运行、调优与演进相关的全套SDK能力 | [docs/](https://gitcode.com/openJiuwen/agent-core/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/agent-core/tree/develop/docs) |
+| [agent-core-java](https://gitcode.com/openJiuwen/agent-core-java) | openJiuwen agent core Java是 openJiuwen Core的 Java版本，提供AI Agent开发、运行、调优与演进相关的全套SDK能力。 | [documents/](https://gitcode.com/openJiuwen/agent-core-java/tree/develop/documents) | [documents/](https://github.com/openJiuwen-ai/agent-core-java/tree/develop/documents) |
+| [agent-core-rust](https://gitcode.com/openJiuwen/agent-core-rust) | jiuwen agent core rust是 openJiuwen Core的 rust版本，提供AI Agent开发、运行、调优与演进相关的全套SDK能力。 | [docs/](https://gitcode.com/openJiuwen/agent-core-rust/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/agent-core-rust/tree/main/docs) |
+| [agent-dx](https://gitcode.com/openJiuwen/agent-dx) | agent-dx (Agent Distributed eXecutor) 是 openJiuwen Agent Runtime 的一种分布式执行底座，用于承载 agent 注册、调用、会话管理等开发者工具。 | [docs/](https://gitcode.com/openJiuwen/agent-dx/tree/master/docs) | [docs/](https://github.com/openJiuwen-ai/agent-dx/tree/master/docs) |
+| [agent-gateway](https://gitcode.com/openJiuwen/agent-gateway) | Agent Gateway是所有客户端到 Agent 的统一网关：提供多频道接入、请求路由与调度能力 | [docs/](https://gitcode.com/openJiuwen/agent-gateway/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/agent-gateway/tree/develop/docs) |
+| [agent-infer](https://gitcode.com/openJiuwen/agent-infer) | vLLM based inference framework for agentic workload. | [docs/](https://gitcode.com/openJiuwen/agent-infer/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/agent-infer/tree/main/docs) |
+| [agent-insight](https://gitcode.com/openJiuwen/agent-insight) | Agent Insight 是开源 AgentOps 平台，致力于构建「观测 → 评测 → 诊断 → 优化」持续运转的能力闭环，以及贯穿全流程的可靠性保障能力，将黑盒化的Agent转化为可观测、可度量、可治理的可信资产，使生产级Agent做到"行为看得清、故障诊得准、服务跑得稳"，并持续进化。 | [docs/](https://gitcode.com/openJiuwen/agent-insight/tree/master/docs) | [docs/](https://github.com/openJiuwen-ai/agent-insight/tree/master/docs) |
+| [agent-memory](https://gitcode.com/openJiuwen/agent-memory) | Jiuwen Memory 是一款面向 AI 智能体的记忆系统，为智能体提供记忆提取、存储、检索与共享迁移能力。支持多模态记忆构建，可以多种形式对接不同智能体应用，提供精准、高性能、原生记忆安全，可配置化记忆能力。 | [docs/](https://gitcode.com/openJiuwen/agent-memory/tree/mem2.0/docs) | [docs/](https://github.com/openJiuwen-ai/agent-memory/tree/mem2.0/docs) |
+| [agent-plugin](https://gitcode.com/openJiuwen/agent-plugin) | openJiuwen 社区官方插件仓库——一套轻量、易扩展的插件体系，让能力集成像搭积木一样简单。 | [docs/](https://gitcode.com/openJiuwen/agent-plugin/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/agent-plugin/tree/main/docs) |
+| [agent-protocol](https://gitcode.com/openJiuwen/agent-protocol) | openJiuwen agent-protocol提供agent通信协议实现，包括MCP、A2A协议的C++ SDK | — | — |
+| [agent-runtime](https://gitcode.com/openJiuwen/agent-runtime) | openJiuwen Agent Serving 是 openJiuwen 体系中的智能体运行与部署管理平台，致力于将 Agent 从“开发态”稳定带到“生产态”，让发布、运行、管理更加标准与可控。 | [docs/](https://gitcode.com/openJiuwen/agent-runtime/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/agent-runtime/tree/main/docs) |
+| [agent-runtime-java](https://gitcode.com/openJiuwen/agent-runtime-java) | openJiuwen Agent Runtime Java 是 Agent 分布式运行时的 Java 实现仓库，承载 Agent Server、Runtime Manager 等运行时组件。 | [documents/](https://gitcode.com/openJiuwen/agent-runtime-java/tree/develop/documents) | [documents/](https://github.com/openJiuwen-ai/agent-runtime-java/tree/develop/documents) |
+| [agent-security](https://gitcode.com/openJiuwen/agent-security) | agent-security是openJiuwen面向智能体的纵深防御能力仓库，通过动作决策、威胁感知、沙箱隔离等多层能力相互配合，形成agent内生的全生命周期安全防护。 | [docs/](https://gitcode.com/openJiuwen/agent-security/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/agent-security/tree/develop/docs) |
+| [agent-solution](https://gitcode.com/openJiuwen/agent-solution) | openJiuwen agent-solution是面向金融、制造、电力、交通、油气矿山、公共事业等行业的解决方案与通用能力组件扩展仓库。 | — | — |
+| [agent-store](https://gitcode.com/openJiuwen/agent-store) | openJiuwen agent-store承载基于openJiuwen构建的智能体，欢迎各路英豪发挥想象力，积极贡献 | — | — |
+| [agent-studio](https://gitcode.com/openJiuwen/agent-studio) | openJiuwen agent-studio提供零码、低码可视化开发和工作流编排，模型、知识库、插件等各资源管理能力 | [docs/](https://gitcode.com/openJiuwen/agent-studio/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/agent-studio/tree/studio-2.0-dev/docs) |
+| [agent-tools](https://gitcode.com/openJiuwen/agent-tools) | openJiuwen agent-tools面向openJiuwen Agent平台构建Agent Tool生态，欢迎各路英豪发挥想象力，积极贡献 | [docs/](https://gitcode.com/openJiuwen/agent-tools/tree/dev/docs) | [docs/](https://github.com/openJiuwen-ai/agent-tools/tree/dev/docs) |
+| [agentos-enterprise](https://gitcode.com/openJiuwen/agentos-enterprise) | AgentOS Enterprise是openJiuwen构建的企业级智能体操作系统，它能够实现企业级场景下智能体的灵活调度，分布式部署以及统一接入 | [docs/](https://gitcode.com/openJiuwen/agentos-enterprise/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/agentos-enterprise/tree/main/docs) |
+| [co-rsi](https://gitcode.com/openJiuwen/co-rsi) | CO-RSI 是面向 AI 系统的递归自演进框架，旨在让交付产物、智能体 Harness 和模型协同演进，并在统一的评测标准和成本约束下比较不同演进算法的效果。 | [docs/](https://gitcode.com/openJiuwen/co-rsi/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/co-rsi/tree/develop/docs) |
+| [community](https://gitcode.com/openJiuwen/community) | openJiuwen community承载社区章程、社区规范、CLA签署等社区运作类相关信息 | — | — |
+| [computer-use](https://gitcode.com/openJiuwen/computer-use) | openJiuwen跨平台的桌面操控助手，让智能体像人一样读屏幕、点鼠标、填表单。通过统一元素接口和目标校验、多路径执行、编译缓存等技术，打造高可靠、高效率和长程任务稳定的电脑操控智能体。 支持SDK独立部署，提供A2A、MCP等多种接入方式； 支持macOS、Windows、Linux等多操作系统。 | [docs/](https://gitcode.com/openJiuwen/computer-use/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/computer-use/tree/develop/docs) |
+| [DataSwarm](https://gitcode.com/openJiuwen/DataSwarm) | DataSwarm 是基于 JiuwenSwarm 构建的企业数据智能体，连接现有数据平台与业务知识，通过自然语言对话完成问数与深度分析。 | [docs/](https://gitcode.com/openJiuwen/DataSwarm/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/DataSwarm/tree/main/docs) |
+| [deepsearch](https://gitcode.com/openJiuwen/deepsearch) | openJiuwen DeepSearch是一款知识增强的深度搜索与研究框架，有业界领先的片段级引用和溯源推理能力，提供精准Agentic搜索与研究能力 | [deepsearch/docs/](https://gitcode.com/openJiuwen/deepsearch/tree/dev/deepsearch/docs) | [deepsearch/docs/](https://github.com/openJiuwen-ai/deepsearch/tree/main/deepsearch/docs) |
+| [FAST-Evolve](https://gitcode.com/openJiuwen/FAST-Evolve) | FAST-Evolve 是面向算法优化的一站式智能体进化工具链。给出算法问题描述和评测标准，它就能驱动 Coding Agent 自主探索算法方案设计，依据评测反馈持续迭代，让更优解不断涌现。 | [docs/](https://gitcode.com/openJiuwen/FAST-Evolve/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/FAST-Evolve/tree/main/docs) |
+| [iCode](https://gitcode.com/openJiuwen/iCode) | 一个纯线下、纯本地的灵活AI开发平台，也是一套面向 AI 智能体时代的智能体与工作流工具，专为私域研发场景打造。主打极致 TUI 体验，轻量、可扩展、易于使用、方便部署。你的数据、你的 Agent、你的工作流，全部由你定义、由你掌控。 | [docs/](https://gitcode.com/openJiuwen/iCode/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/iCode/tree/main/docs) |
+| [jiuwenswarm](https://gitcode.com/openJiuwen/jiuwenswarm) | JiuwenSwarm 是一款基于openJiuwen开发的智能AI Agent，它能够将大语言模型的强大能力，通过你日常使用的各类通讯应用，直接延伸至你的指尖。 | [docs/](https://gitcode.com/openJiuwen/jiuwenswarm/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/jiuwenswarm/tree/develop/docs) |
+| [jiuwensymbiosis](https://gitcode.com/openJiuwen/jiuwensymbiosis) | Jiuwen Symbiosis就是一个"能懂人话、看得见物理世界、长了四肢的智能助手"。用户不需要示教，不需要教它怎么抓东西，怎么走路，就像指挥一个经验丰富的工人一样，用自然语言下任务，它就能自己完成感知、理解、规划、执行。 | [docs/](https://gitcode.com/openJiuwen/jiuwensymbiosis/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/jiuwensymbiosis/tree/main/docs) |
+| [model-router](https://gitcode.com/openJiuwen/model-router) |  | [docs/](https://gitcode.com/openJiuwen/model-router/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/model-router/tree/main/docs) |
+| [relay](https://gitcode.com/openJiuwen/relay) | Relay 是一个多智能体协作平台，通过统一的界面进行协作开发、代码审查、任务管理，将多个 AI Agent 组织成一个真正的团队。 | — | — |
+| [sciencediscovery](https://gitcode.com/openJiuwen/sciencediscovery) | ScienceDiscovery是专为科学研究打造的一站式AI科研工作台。依托该平台，科研人员能够一站式高效完成“文献阅读、假设提出、代码编写、实验试错、参数调优”这一极为繁琐的科研探索流程。 | [docs/](https://gitcode.com/openJiuwen/sciencediscovery/tree/main/docs) | [docs/](https://github.com/openJiuwen-ai/sciencediscovery/tree/main/docs) |
+| [skillhub](https://gitcode.com/openJiuwen/skillhub) | openJiuwen Agentic Hub（本仓库）是 openJiuwen 生态中 Agent 资产（Skill、SwarmSkill、插件、连接器、专家、专家团）的托管与分发开源实现，供团队在自有环境中部署使用。 | [docs/](https://gitcode.com/openJiuwen/skillhub/tree/develop/docs) | [docs/](https://github.com/openJiuwen-ai/skillhub/tree/develop/docs) |
+
+“—”表示该侧暂无独立 docs 目录或尚未同步到 GitHub。
+
+---
+
+数据取自 gitcode / GitHub 组织公开信息（2026-12-03 快照）。
