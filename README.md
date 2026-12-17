@@ -1,4 +1,7 @@
 # Documentation Center
+
+[简体中文](./README_zh.md)
+
 ## Overview
 The docs repository hosts the openJiuwen product overview documentation, and aggregates documentation entry points for all community open-source repositories. Technical docs still live in each repository's `docs` directory as the single source of truth; this repository only aggregates paths as a unified entry point: **Chinese docs** point to the gitcode docs listing, **English docs** point to the GitHub docs listing.
 
